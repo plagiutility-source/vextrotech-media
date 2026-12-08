@@ -473,9 +473,9 @@ section{padding:100px 0}
 .product-card .btn-primary:hover{background:#EFF6FF;color:var(--blue-dark)}
 .product-visual{display:flex;justify-content:center}
 .pv-card{background:#fff;border-radius:20px;padding:26px 22px;text-align:center;box-shadow:0 18px 50px rgba(2,6,23,.35);width:100%;max-width:260px}
-.pv-name{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.25rem;color:var(--dark);letter-spacing:.02em}
-.pv-stars{color:#F59E0B;letter-spacing:3px;font-size:1rem;margin:8px 0 12px}
-.pv-qr{width:100%;aspect-ratio:1/1;border-radius:12px;background:repeating-conic-gradient(#0F172A 0 25%,#fff 0 50%) 0 0/16px 16px;border:1px solid var(--border);margin-bottom:12px}
+.pv-logo{display:block;height:38px;width:auto;margin:0 auto 18px}
+.pv-qr{border:1px solid var(--border);border-radius:12px;padding:10px;margin-bottom:14px;background:#fff}
+.pv-qr img{display:block;width:100%;height:auto;border-radius:4px}
 .pv-line{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-light);font-weight:600}
 @media(max-width:900px){.product-card{grid-template-columns:1fr;padding:30px}.product-visual{order:-1}.pv-card{max-width:200px;padding:20px}}
 .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
@@ -1509,9 +1509,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
       <div class="product-visual" aria-hidden="true">
         <div class="pv-card">
-          <div class="pv-name">SayHERE</div>
-          <div class="pv-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <div class="pv-qr"></div>
+          <img class="pv-logo" src="assets/sayhere-logo.svg" alt="" width="160" height="40">
+          <div class="pv-qr">
+            <img src="assets/sayhere-qr.svg" alt="" width="512" height="512">
+          </div>
           <div class="pv-line">Scan &middot; Review &middot; Reward</div>
         </div>
       </div>
