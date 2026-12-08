@@ -1,0 +1,6 @@
+# Vextrotech and Media — https://vextrotechmedia.world
+User-agent: *
+Allow: /
+
+# No crawl-delay: the site is a single static page.
+Sitemap: https://vextrotechmedia.world/sitemap.xml
