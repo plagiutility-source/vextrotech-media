@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="15 10 110 110" role="img" aria-label="SayHERE icon">
+  <defs>
+    <linearGradient id="shib" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#0E9F6E"/>
+    </linearGradient>
+    <linearGradient id="shig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF08A"/><stop offset="1" stop-color="#FFC61A"/>
+    </linearGradient>
+  </defs>
+  <path d="M50 15H90A30 30 0 0 1 120 45V85A30 30 0 0 1 90 115H20V45A30 30 0 0 1 50 15Z" fill="url(#shib)"/>
+  <g transform="translate(70 65) scale(2) translate(-24 -24)" fill="none" stroke="url(#shig)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32.75 19.5a4.25 4.25 0 0 1-4.25-4.25A4.25 4.25 0 0 0 24.25 11h-.5a4.25 4.25 0 0 0-4.25 4.25a4.25 4.25 0 0 1-4.25 4.25A4.25 4.25 0 0 0 11 23.75v.5a4.25 4.25 0 0 0 4.25 4.25a4.25 4.25 0 0 1 4.25 4.25A4.25 4.25 0 0 0 23.75 37h.5a4.25 4.25 0 0 0 4.25-4.25a4.25 4.25 0 0 1 4.25-4.25A4.25 4.25 0 0 0 37 24.25v-.5a4.25 4.25 0 0 0-4.25-4.25"/>
+    <path d="M33.37 27.005a4.25 4.25 0 0 1 0-6.01a4.25 4.25 0 0 0 0-6.01l-.354-.354a4.25 4.25 0 0 0-6.01 0a4.25 4.25 0 0 1-6.011 0a4.25 4.25 0 0 0-6.01 0l-.354.353a4.25 4.25 0 0 0 0 6.01a4.25 4.25 0 0 1 0 6.011a4.25 4.25 0 0 0 0 6.01l.353.354a4.25 4.25 0 0 0 6.01 0a4.25 4.25 0 0 1 6.011 0a4.25 4.25 0 0 0 6.01 0l.354-.353a4.25 4.25 0 0 0 0-6.01"/>
+  </g>
+</svg>
