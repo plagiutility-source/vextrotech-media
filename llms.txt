@@ -23,7 +23,7 @@
 - Website design and development, landing pages and conversion optimisation
 
 ## Products
-- SayHERE (SayHere): Google review funnel software for local businesses, built by Vextrotech and Media. One QR scan or NFC tap lets a customer post a Google review written from their answers, or send the owner a private message. Google review auto-reply is included on every plan except Starter. Prices in INR: Free ₹0 (10 scans a month), Starter ₹499 a month (1,000 scans), Pro ₹699 a month (10,000 scans), Enterprise custom (unlimited locations and scans).
+- SayHERE (SayHere): Google review funnel software for local businesses, built by Vextrotech and Media. One QR scan or NFC tap lets a customer post a Google review written from their answers, or send the owner a private message. Both plans include the same features: Google reviews with private feedback, AI review drafts, a live digital menu, social links, UPI payments and guest Wi-Fi. Loyalty card and rewards are coming soon. Prices in INR: Free ₹0 (1 location, 10 scans a month) and Starter ₹199 a month (1 location, unlimited scans). International prices are $7 a month in the US and UK and $5 elsewhere; USD billing starts soon.
 - SayHERE page: https://vextrotechmedia.world/sayhere/
 
 ## Products and subdomains
