@@ -398,7 +398,7 @@ h1,h2,h3,h4,h5{font-family:'Poppins',sans-serif}
 .fade-up.visible{opacity:1;transform:translateY(0)}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:all .3s}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.98);border-bottom:1px solid var(--border);transition:box-shadow .25s,background .25s}
 nav.scrolled{box-shadow:0 2px 32px rgba(59,130,246,.10)}
 .nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;height:90px;display:flex;align-items:center;gap:32px}
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
@@ -445,7 +445,9 @@ h1.hero-title span{background:linear-gradient(135deg,var(--blue),#7C3AED);-webki
 .hero-float-card.c1{top:10%;left:-20px;animation:float 4s ease-in-out infinite .5s}
 .hero-float-card.c2{bottom:15%;right:-20px;animation:float 5.5s ease-in-out infinite 1s}
 .hero-float-card.c3{top:55%;left:-30px;animation:float 4.5s ease-in-out infinite 2s}
-.float-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.float-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.float-icon svg{width:19px;height:19px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.float-icon.blue svg{stroke:#2563EB}.float-icon.green svg{stroke:#0E9F6E}.float-icon.purple svg{stroke:#7C3AED}
 .float-icon.blue{background:var(--blue-light)}
 .float-icon.green{background:#DCFCE7}
 .float-icon.purple{background:#EDE9FE}
@@ -458,7 +460,8 @@ h1.hero-title span{background:linear-gradient(135deg,var(--blue),#7C3AED);-webki
 .logos-track{overflow:hidden}
 .logos-inner{display:flex;gap:48px;animation:scroll 25s linear infinite;width:max-content}
 .logo-item{display:flex;align-items:center;gap:10px;white-space:nowrap;padding:12px 24px;background:var(--gray-bg);border:1px solid var(--border);border-radius:12px;font-family:'Poppins',sans-serif;font-weight:700;font-size:.85rem;color:var(--text-light);flex-shrink:0}
-.logo-item .li{font-size:1.1rem}
+.logo-item .li{display:flex;align-items:center;color:var(--blue-dark)}
+.logo-item .li svg{width:16px;height:16px;fill:currentColor}
 
 /* SECTIONS */
 section{padding:100px 0}
@@ -493,7 +496,8 @@ section{padding:100px 0}
 .service-cat::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),#7C3AED);opacity:0;transition:.3s}
 .service-cat:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--blue-mid)}
 .service-cat:hover::before{opacity:1}
-.sc-icon{width:52px;height:52px;background:var(--blue-light);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px}
+.sc-icon{width:52px;height:52px;background:var(--blue-light);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.sc-icon svg{width:26px;height:26px;fill:none;stroke:var(--blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .sc-title{font-family:'Poppins',sans-serif;font-size:1.1rem;font-weight:700;color:var(--dark);margin-bottom:16px}
 .sc-list{list-style:none;margin-bottom:24px}
 .sc-list li{font-size:.875rem;color:var(--text-light);padding:6px 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px}
@@ -508,7 +512,8 @@ section{padding:100px 0}
 .sol-card{background:linear-gradient(135deg,var(--blue-light),#F0F4FF);border:1px solid var(--blue-mid);border-radius:20px;padding:32px;transition:all .3s;position:relative;overflow:hidden}
 .sol-card::after{content:'';position:absolute;bottom:-20px;right:-20px;width:80px;height:80px;background:rgba(59,130,246,.08);border-radius:50%}
 .sol-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
-.sol-icon{font-size:2.2rem;margin-bottom:16px}
+.sol-icon{width:48px;height:48px;border-radius:12px;background:#fff;border:1px solid var(--blue-mid);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.sol-icon svg{width:24px;height:24px;fill:none;stroke:var(--blue-dark);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .sol-title{font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;color:var(--dark);margin-bottom:10px}
 .sol-desc{font-size:.875rem;color:var(--text-light);line-height:1.6}
 .sol-badge{display:inline-block;background:var(--blue);color:#fff;font-size:.7rem;font-weight:600;padding:3px 10px;border-radius:20px;font-family:'Poppins',sans-serif;margin-top:14px}
@@ -552,9 +557,10 @@ section{padding:100px 0}
 #results .section-tag{background:rgba(59,130,246,.2);color:#93C5FD}
 .results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .results-note{max-width:760px;margin:28px auto 0;text-align:center;font-size:.82rem;line-height:1.7;color:var(--text-light)}
-.result-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:36px;backdrop-filter:blur(10px);transition:all .3s}
+.result-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:36px;transition:box-shadow .3s,border-color .3s}
 .result-card:hover{background:rgba(255,255,255,.1);transform:translateY(-4px)}
-.result-icon{font-size:2rem;margin-bottom:16px}
+.result-icon{width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.result-icon svg{width:24px;height:24px;fill:none;stroke:#93C5FD;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .result-client{font-size:.8rem;font-weight:600;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.1em;font-family:'Poppins',sans-serif;margin-bottom:8px}
 .result-stat{font-family:'Poppins',sans-serif;font-size:2.8rem;font-weight:900;color:var(--blue);line-height:1.1;margin-bottom:8px}
 .result-label{font-size:.95rem;color:rgba(255,255,255,.8);line-height:1.5}
@@ -572,7 +578,8 @@ section{padding:100px 0}
 .about-content .section-sub{margin-bottom:28px}
 .values-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
 .value-item{display:flex;align-items:flex-start;gap:12px;background:var(--white);border:1px solid var(--border);border-radius:14px;padding:16px}
-.value-icon{font-size:1.3rem;flex-shrink:0}
+.value-icon{width:34px;height:34px;border-radius:9px;background:var(--blue-light);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.value-icon svg{width:18px;height:18px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .value-text .vt{font-family:'Poppins',sans-serif;font-size:.875rem;font-weight:700;color:var(--dark)}
 .value-text .vd{font-size:.78rem;color:var(--text-light)}
 .mission-box{background:linear-gradient(135deg,var(--blue-light),#EDE9FE);border:1px solid var(--blue-mid);border-radius:16px;padding:20px 24px;margin:24px 0;border-left:4px solid var(--blue)}
@@ -674,6 +681,7 @@ footer{background:#F1F5F9;color:var(--text);padding:64px 0 32px;border-top:2px s
 .mobile-nav{display:none;position:fixed;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 12px 40px rgba(59,130,246,.13);z-index:999;padding:12px 16px 20px;flex-direction:column;gap:2px;transform:translateY(-8px);opacity:0;pointer-events:none;transition:transform .28s ease,opacity .28s ease}
 .mobile-nav.open{transform:translateY(0);opacity:1;pointer-events:all}
 .mobile-nav a{font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:600;color:var(--text);text-decoration:none;padding:12px 14px;border-radius:10px;transition:all .2s;display:flex;align-items:center;gap:10px}
+.mobile-nav a svg{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .mobile-nav a:hover,.mobile-nav a:active{color:var(--blue);background:var(--blue-light)}
 .mobile-nav-divider{height:1px;background:var(--border);margin:8px 0}
 .mobile-nav-btns{display:flex;gap:10px;margin-top:6px}
@@ -1108,9 +1116,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <div id="userDropdown" style="display:none;position:absolute;top:70px;right:32px;background:#fff;border:1px solid #E2E8F0;border-radius:14px;box-shadow:0 12px 40px rgba(59,130,246,.15);padding:8px;min-width:200px;z-index:2000;">
           <div id="dropName" style="padding:12px 16px;font-family:'Poppins',sans-serif;font-weight:700;color:#0F172A;border-bottom:1px solid #F1F5F9;font-size:.95rem;"></div>
           <div id="dropEmail" style="padding:6px 16px 12px;font-size:.78rem;color:#64748B;border-bottom:1px solid #F1F5F9;"></div>
-          <a href="#contact" style="display:block;padding:10px 16px;font-size:.85rem;color:#334155;text-decoration:none;border-radius:8px;font-family:'Poppins',sans-serif;font-weight:500;" onmouseover="this.style.background='#EFF6FF'" onmouseout="this.style.background='none'">📋 My Proposals</a>
-          <a href="#contact" style="display:block;padding:10px 16px;font-size:.85rem;color:#334155;text-decoration:none;border-radius:8px;font-family:'Poppins',sans-serif;font-weight:500;" onmouseover="this.style.background='#EFF6FF'" onmouseout="this.style.background='none'">⚙️ Account Settings</a>
-          <button type="button" onclick="logout()" style="width:100%;text-align:left;padding:10px 16px;font-size:.85rem;color:#EF4444;background:none;border:none;cursor:pointer;border-radius:8px;font-family:'Poppins',sans-serif;font-weight:600;" onmouseover="this.style.background='#FEF2F2'" onmouseout="this.style.background='none'">🚪 Logout</button>
+          <a href="#contact" style="display:block;padding:10px 16px;font-size:.85rem;color:#334155;text-decoration:none;border-radius:8px;font-family:'Poppins',sans-serif;font-weight:500;" onmouseover="this.style.background='#EFF6FF'" onmouseout="this.style.background='none'"><svg width="15" height="15" viewBox="0 0 24 24" style="vertical-align:-2px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8l-5-5Z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h4"/></svg>My Proposals</a>
+          <a href="#contact" style="display:block;padding:10px 16px;font-size:.85rem;color:#334155;text-decoration:none;border-radius:8px;font-family:'Poppins',sans-serif;font-weight:500;" onmouseover="this.style.background='#EFF6FF'" onmouseout="this.style.background='none'"><svg width="15" height="15" viewBox="0 0 24 24" style="vertical-align:-2px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M2.5 12h3M18.5 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>Account Settings</a>
+          <button type="button" onclick="logout()" style="width:100%;text-align:left;padding:10px 16px;font-size:.85rem;color:#EF4444;background:none;border:none;cursor:pointer;border-radius:8px;font-family:'Poppins',sans-serif;font-weight:600;" onmouseover="this.style.background='#FEF2F2'" onmouseout="this.style.background='none'"><svg width="15" height="15" viewBox="0 0 24 24" style="vertical-align:-2px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><path d="M15 4h3.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H15M10 8l-4 4 4 4M6 12h10"/></svg>Logout</button>
         </div>
       </div>
     </div>
@@ -1123,12 +1131,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <!-- MOBILE NAV DRAWER -->
 <div class="mobile-nav" id="mobileNav">
-  <a href="#hero" onclick="closeMobileNav()">🏠 Home</a>
-  <a href="#services" onclick="closeMobileNav()">⚡ Services</a>
-  <a href="#solutions" onclick="closeMobileNav()">💡 Solutions</a>
-  <a href="#pricing" onclick="closeMobileNav()">💰 Pricing</a>
-  <a href="#about" onclick="closeMobileNav()">👥 About</a>
-  <a href="#contact" onclick="closeMobileNav()">📬 Contact</a>
+  <a href="#hero" onclick="closeMobileNav()"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h4.5v-5.5h4V21h4.5V9.5"/></svg>Home</a>
+  <a href="#services" onclick="closeMobileNav()"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>Services</a>
+  <a href="#solutions" onclick="closeMobileNav()"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5.9 1.2.9 2V16h5.4v-.2c0-.8.3-1.5.9-2A6 6 0 0 0 12 3Z"/></svg>Solutions</a>
+  <a href="#pricing" onclick="closeMobileNav()"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg>Pricing</a>
+  <a href="#about" onclick="closeMobileNav()"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3.2 3.2 0 0 1 0 5.6M17.5 14.3A5.5 5.5 0 0 1 21 20"/></svg>About</a>
+  <a href="#contact" onclick="closeMobileNav()"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>Contact</a>
   <div class="mobile-nav-divider"></div>
   <div class="mobile-nav-btns" id="mobileNavAuthBtns">
     <button type="button" class="btn btn-outline" onclick="closeMobileNav();openAuth('login')">Login</button>
@@ -1136,7 +1144,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   </div>
   <div id="mobileNavUserArea" style="display:none;">
     <div id="mobileNavWelcome" style="font-family:'Poppins',sans-serif;font-size:.9rem;font-weight:600;color:#0F172A;padding:8px 16px;"></div>
-    <button type="button" onclick="logout();closeMobileNav();" style="width:100%;text-align:left;padding:12px 16px;font-size:.9rem;color:#EF4444;background:none;border:1px solid #FECACA;cursor:pointer;border-radius:10px;font-family:'Poppins',sans-serif;font-weight:600;margin-top:4px;">🚪 Logout</button>
+    <button type="button" onclick="logout();closeMobileNav();" style="width:100%;text-align:left;padding:12px 16px;font-size:.9rem;color:#EF4444;background:none;border:1px solid #FECACA;cursor:pointer;border-radius:10px;font-family:'Poppins',sans-serif;font-weight:600;margin-top:4px;"><svg width="15" height="15" viewBox="0 0 24 24" style="vertical-align:-2px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><path d="M15 4h3.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H15M10 8l-4 4 4 4M6 12h10"/></svg>Logout</button>
   </div>
 </div>
 
@@ -1166,7 +1174,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
       <!-- LOGIN FORM -->
       <div id="loginForm">
-        <h2 style="font-family:'Poppins',sans-serif;font-size:1.3rem;font-weight:800;color:#0F172A;margin-bottom:4px;text-align:center;">Welcome Back 👋</h2>
+        <h2 style="font-family:'Poppins',sans-serif;font-size:1.3rem;font-weight:800;color:#0F172A;margin-bottom:4px;text-align:center;">Welcome Back</h2>
         <p style="font-size:.82rem;color:#64748B;text-align:center;margin-bottom:18px;">Login to your Vextrotech account</p>
         <div id="loginError" style="display:none;background:#FEF2F2;border:1px solid #FECACA;color:#DC2626;padding:11px 14px;border-radius:10px;font-size:.82rem;margin-bottom:14px;font-family:'Poppins',sans-serif;font-weight:500;"></div>
         <div style="margin-bottom:12px;">
@@ -1177,7 +1185,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <div style="margin-bottom:6px;position:relative;">
           <label style="display:block;font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:600;color:#0F172A;margin-bottom:5px;">Password <span style="color:#EF4444;">*</span></label>
           <input id="loginPassword" type="password" placeholder="Enter your password" autocomplete="current-password" style="width:100%;padding:12px 44px 12px 14px;border:1.5px solid #E2E8F0;border-radius:10px;font-size:.88rem;font-family:'Inter',sans-serif;outline:none;color:#0F172A;box-sizing:border-box;" onfocus="this.style.borderColor='#3B82F6';this.style.boxShadow='0 0 0 3px rgba(59,130,246,.1)'" onblur="this.style.borderColor='#E2E8F0';this.style.boxShadow='none'" onkeydown="if(event.key==='Enter')doLogin()" oninput="clearFieldErr('loginPassErr')">
-          <span onclick="togglePw('loginPassword',this)" style="position:absolute;right:13px;top:34px;cursor:pointer;font-size:.95rem;user-select:none;">👁️</span>
+          <span onclick="togglePw('loginPassword',this)" style="position:absolute;right:13px;top:34px;cursor:pointer;font-size:.95rem;user-select:none;display:block;line-height:0;"><svg width="18" height="18" viewBox="0 0 24 24" style="display:block;fill:none;stroke:#94A3B8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></span>
           <div id="loginPassErr" style="display:none;font-size:.72rem;color:#EF4444;margin-top:3px;font-family:'Poppins',sans-serif;"></div>
         </div>
         <div style="text-align:right;margin-bottom:18px;"><a href="#" onclick="doForgotPassword(event)" style="font-size:.78rem;color:#3B82F6;text-decoration:none;font-family:'Poppins',sans-serif;font-weight:500;">Forgot password?</a></div>
@@ -1187,7 +1195,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
       <!-- SIGNUP FORM -->
       <div id="signupForm" style="display:none;">
-        <h2 style="font-family:'Poppins',sans-serif;font-size:1.3rem;font-weight:800;color:#0F172A;margin-bottom:4px;text-align:center;">Create Account 🚀</h2>
+        <h2 style="font-family:'Poppins',sans-serif;font-size:1.3rem;font-weight:800;color:#0F172A;margin-bottom:4px;text-align:center;">Create Account</h2>
         <p style="font-size:.82rem;color:#64748B;text-align:center;margin-bottom:18px;">Join Vextrotech &amp; start growing</p>
         <div id="signupError" style="display:none;background:#FEF2F2;border:1px solid #FECACA;color:#DC2626;padding:11px 14px;border-radius:10px;font-size:.82rem;margin-bottom:14px;font-family:'Poppins',sans-serif;font-weight:500;"></div>
         <div id="signupSuccess" style="display:none;background:#F0FDF4;border:1px solid #BBF7D0;color:#16A34A;padding:11px 14px;border-radius:10px;font-size:.82rem;margin-bottom:14px;font-family:'Poppins',sans-serif;font-weight:500;"></div>
@@ -1219,7 +1227,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <div style="margin-bottom:12px;position:relative;">
           <label style="display:block;font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:600;color:#0F172A;margin-bottom:5px;">Password <span style="color:#EF4444;">*</span></label>
           <input id="signupPassword" type="password" placeholder="Min 8 chars, 1 uppercase, 1 number" autocomplete="new-password" style="width:100%;padding:12px 44px 12px 14px;border:1.5px solid #E2E8F0;border-radius:10px;font-size:.88rem;font-family:'Inter',sans-serif;outline:none;color:#0F172A;box-sizing:border-box;" onfocus="this.style.borderColor='#3B82F6';this.style.boxShadow='0 0 0 3px rgba(59,130,246,.1)'" onblur="this.style.borderColor='#E2E8F0';this.style.boxShadow='none'" oninput="updatePwStrength(this.value);clearFieldErr('sfPassErr')">
-          <span onclick="togglePw('signupPassword',this)" style="position:absolute;right:13px;top:34px;cursor:pointer;font-size:.95rem;user-select:none;">👁️</span>
+          <span onclick="togglePw('signupPassword',this)" style="position:absolute;right:13px;top:34px;cursor:pointer;font-size:.95rem;user-select:none;display:block;line-height:0;"><svg width="18" height="18" viewBox="0 0 24 24" style="display:block;fill:none;stroke:#94A3B8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></span>
           <div id="sfPassErr" style="display:none;font-size:.72rem;color:#EF4444;margin-top:3px;font-family:'Poppins',sans-serif;"></div>
           <div style="margin-top:6px;height:4px;border-radius:4px;background:#E2E8F0;overflow:hidden;"><div id="pwStrengthBar" style="height:100%;width:0%;border-radius:4px;transition:all .3s;background:#EF4444;"></div></div>
           <div id="pwStrengthLabel" style="font-size:.7rem;color:#94A3B8;margin-top:3px;font-family:'Poppins',sans-serif;"></div>
@@ -1227,7 +1235,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <div style="margin-bottom:20px;position:relative;">
           <label style="display:block;font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:600;color:#0F172A;margin-bottom:5px;">Confirm Password <span style="color:#EF4444;">*</span></label>
           <input id="signupConfirm" type="password" placeholder="Re-enter password" autocomplete="new-password" style="width:100%;padding:12px 44px 12px 14px;border:1.5px solid #E2E8F0;border-radius:10px;font-size:.88rem;font-family:'Inter',sans-serif;outline:none;color:#0F172A;box-sizing:border-box;" onfocus="this.style.borderColor='#3B82F6';this.style.boxShadow='0 0 0 3px rgba(59,130,246,.1)'" onblur="this.style.borderColor='#E2E8F0';this.style.boxShadow='none'" onkeydown="if(event.key==='Enter')doSignup()" oninput="clearFieldErr('sfConfirmErr')">
-          <span onclick="togglePw('signupConfirm',this)" style="position:absolute;right:13px;top:34px;cursor:pointer;font-size:.95rem;user-select:none;">👁️</span>
+          <span onclick="togglePw('signupConfirm',this)" style="position:absolute;right:13px;top:34px;cursor:pointer;font-size:.95rem;user-select:none;display:block;line-height:0;"><svg width="18" height="18" viewBox="0 0 24 24" style="display:block;fill:none;stroke:#94A3B8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></span>
           <div id="sfConfirmErr" style="display:none;font-size:.72rem;color:#EF4444;margin-top:3px;font-family:'Poppins',sans-serif;"></div>
         </div>
         <button type="button" onclick="doSignup()" style="width:100%;padding:13px;background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff;border:none;border-radius:12px;font-family:'Poppins',sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;box-shadow:0 4px 16px rgba(59,130,246,.35);transition:all .2s;" onmouseover="this.style.transform='translateY(-1px)';this.style.boxShadow='0 8px 24px rgba(59,130,246,.5)'" onmouseout="this.style.transform='none';this.style.boxShadow='0 4px 16px rgba(59,130,246,.35)'">Create My Account →</button>
@@ -1237,7 +1245,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <!-- GOOGLE PHONE COMPLETION -->
       <div id="googlePhoneForm" style="display:none;">
         <div style="text-align:center;margin-bottom:16px;">
-          <div style="font-size:2rem;margin-bottom:8px;">📱</div>
+          <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:14px;background:#EFF6FF;display:flex;align-items:center;justify-content:center;"><svg width="24" height="24" viewBox="0 0 24 24" style="fill:none;stroke:#2563EB;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
           <h3 style="font-family:'Poppins',sans-serif;font-size:1.1rem;font-weight:800;color:#0F172A;margin-bottom:6px;">One Last Step!</h3>
           <p style="font-size:.82rem;color:#64748B;font-family:'Inter',sans-serif;">Add your phone number to complete your profile.</p>
         </div>
@@ -1300,15 +1308,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         </div>
       </div>
       <div class="hero-float-card c1">
-        <div class="float-icon blue">🤖</div>
+        <div class="float-icon blue"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></div>
         <div class="float-text"><div class="ft-num">24/7</div><div class="ft-label">Lead Capture</div></div>
       </div>
       <div class="hero-float-card c2">
-        <div class="float-icon green">📈</div>
+        <div class="float-icon green"><svg viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
         <div class="float-text"><div class="ft-num">&lt;60s</div><div class="ft-label">First Response</div></div>
       </div>
       <div class="hero-float-card c3">
-        <div class="float-icon purple">⚡</div>
+        <div class="float-icon purple"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div>
         <div class="float-text"><div class="ft-num">7–14 Days</div><div class="ft-label">To Go Live</div></div>
       </div>
     </div>
@@ -1326,8 +1334,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-hospital-fill" viewBox="0 0 16 16">
   <path d="M6 0a1 1 0 0 0-1 1v1a1 1 0 0 0-1 1v4H1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h6v-2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5V16h6a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-3V3a1 1 0 0 0-1-1V1a1 1 0 0 0-1-1zm2.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM2.25 9h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5A.25.25 0 0 1 2 9.75v-.5A.25.25 0 0 1 2.25 9m0 2h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25v-.5a.25.25 0 0 1 .25-.25M2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zM13.25 9h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25v-.5a.25.25 0 0 1 .25-.25M13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25v-.5a.25.25 0 0 1 .25-.25"/>
 </svg></span> Healthcare &amp; Clinics</div>
-      <div class="logo-item"><span class="li">🎓</span> Education &amp; Coaching</div>
-      <div class="logo-item"><span class="li">🛍️</span> E-commerce &amp; D2C</div>
+      <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 1 0 4.5l8 3.5 8-3.5L8 1Zm0 5.2L2.5 3.9 1 4.6l7 3.1 7-3.1-1.5-.7L8 6.2Z"/><path d="M3 7.2v3.1c0 1.3 2.2 2.9 5 2.9s5-1.6 5-2.9V7.2l-5 2.2-5-2.2Zm12 .8v4h-1V8h1Z"/></svg></span> Education &amp; Coaching</div>
+      <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 1a3 3 0 0 0-3 3v1H2.5l-1 9h13l-1-9H11V4a3 3 0 0 0-3-3Zm0 1.2A1.8 1.8 0 0 1 9.8 4v1H6.2V4A1.8 1.8 0 0 1 8 2.2ZM3.6 6.2h8.8l.7 6.6H2.9l.7-6.6Z"/></svg></span> E-commerce &amp; D2C</div>
       <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bank" viewBox="0 0 16 16">
   <path d="m8 0 6.61 3h.89a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v7a.5.5 0 0 1 .485.38l.5 2a.498.498 0 0 1-.485.62H.5a.498.498 0 0 1-.485-.62l.5-2A.5.5 0 0 1 1 13V6H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 3h.89zM3.777 3h8.447L8 1zM2 6v7h1V6zm2 0v7h2.5V6zm3.5 0v7h1V6zm2 0v7H12V6zM13 6v7h1V6zm2-1V4H1v1zm-.39 9H1.39l-.25 1h13.72z"/>
 </svg></span> Finance Industry</div>
@@ -1346,8 +1354,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-hospital-fill" viewBox="0 0 16 16">
   <path d="M6 0a1 1 0 0 0-1 1v1a1 1 0 0 0-1 1v4H1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h6v-2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5V16h6a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-3V3a1 1 0 0 0-1-1V1a1 1 0 0 0-1-1zm2.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM2.25 9h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5A.25.25 0 0 1 2 9.75v-.5A.25.25 0 0 1 2.25 9m0 2h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25v-.5a.25.25 0 0 1 .25-.25M2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zM13.25 9h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25v-.5a.25.25 0 0 1 .25-.25M13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25v-.5a.25.25 0 0 1 .25-.25"/>
 </svg></span> Healthcare &amp; Clinics</div>
-      <div class="logo-item"><span class="li">🎓</span> Education &amp; Coaching</div>
-      <div class="logo-item"><span class="li">🛍️</span> E-commerce &amp; D2C</div>
+      <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 1 0 4.5l8 3.5 8-3.5L8 1Zm0 5.2L2.5 3.9 1 4.6l7 3.1 7-3.1-1.5-.7L8 6.2Z"/><path d="M3 7.2v3.1c0 1.3 2.2 2.9 5 2.9s5-1.6 5-2.9V7.2l-5 2.2-5-2.2Zm12 .8v4h-1V8h1Z"/></svg></span> Education &amp; Coaching</div>
+      <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 1a3 3 0 0 0-3 3v1H2.5l-1 9h13l-1-9H11V4a3 3 0 0 0-3-3Zm0 1.2A1.8 1.8 0 0 1 9.8 4v1H6.2V4A1.8 1.8 0 0 1 8 2.2ZM3.6 6.2h8.8l.7 6.6H2.9l.7-6.6Z"/></svg></span> E-commerce &amp; D2C</div>
       <div class="logo-item"><span class="li"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bank" viewBox="0 0 16 16">
   <path d="m8 0 6.61 3h.89a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v7a.5.5 0 0 1 .485.38l.5 2a.498.498 0 0 1-.485.62H.5a.498.498 0 0 1-.485-.62l.5-2A.5.5 0 0 1 1 13V6H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 3h.89zM3.777 3h8.447L8 1zM2 6v7h1V6zm2 0v7h2.5V6zm3.5 0v7h1V6zm2 0v7H12V6zM13 6v7h1V6zm2-1V4H1v1zm-.39 9H1.39l-.25 1h13.72z"/>
 </svg></span> Finance &amp; Fintech</div>
@@ -1368,7 +1376,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     </div>
     <div class="services-grid">
       <div class="service-cat fade-up">
-        <div class="sc-icon">🤖</div>
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></div>
         <div class="sc-title">AI Automation</div>
         <ul class="sc-list">
           <li>AI Chatbots</li>
@@ -1380,7 +1388,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <a href="#contact" class="learn-more">Learn More →</a>
       </div>
       <div class="service-cat fade-up">
-        <div class="sc-icon">⚙️</div>
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><path d="M3.5 7h9M17.5 7h3M3.5 17h3M11.5 17h9"/><circle cx="15" cy="7" r="2.5"/><circle cx="9" cy="17" r="2.5"/></svg></div>
         <div class="sc-title">Business Automation</div>
         <ul class="sc-list">
           <li>CRM Automation</li>
@@ -1392,7 +1400,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <a href="#contact" class="learn-more">Learn More →</a>
       </div>
       <div class="service-cat fade-up">
-        <div class="sc-icon">📣</div>
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><path d="M3.5 10v3a2 2 0 0 0 2 2h2l8 4V4l-8 4h-2a2 2 0 0 0-2 2Z"/><path d="M7.5 15v4.5h2.5L8.5 15M19 9.5a4.5 4.5 0 0 1 0 5M21 7a8 8 0 0 1 0 10"/></svg></div>
         <div class="sc-title">Digital Marketing</div>
         <ul class="sc-list">
           <li>SEO</li>
@@ -1404,7 +1412,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <a href="#contact" class="learn-more">Learn More →</a>
       </div>
       <div class="service-cat fade-up">
-        <div class="sc-icon">💻</div>
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 8.5h19M8.5 12.5l-2 2 2 2M15.5 12.5l2 2-2 2"/></svg></div>
         <div class="sc-title">Website Development</div>
         <ul class="sc-list">
           <li>Business Websites</li>
@@ -1428,37 +1436,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     </div>
     <div class="solutions-grid">
       <div class="sol-card fade-up">
-        <div class="sol-icon">🏠</div>
+        <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h4.5v-5.5h4V21h4.5V9.5"/></svg></div>
         <div class="sol-title">Real Estate</div>
         <div class="sol-desc">Automate lead qualification, property follow-ups, and appointment booking to close deals 3x faster.</div>
         <span class="sol-badge">Lead Qualification Automation</span>
       </div>
       <div class="sol-card fade-up">
-        <div class="sol-icon">🏥</div>
+        <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1Z"/><path d="M3.8 12h4.2l2-3 2 5 2-2h6.2"/></svg></div>
         <div class="sol-title">Healthcare</div>
         <div class="sol-desc">Streamline patient booking, reminders, and follow-up care with intelligent automation.</div>
         <span class="sol-badge">Patient Booking Automation</span>
       </div>
       <div class="sol-card fade-up">
-        <div class="sol-icon">🎓</div>
+        <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5 2.5 9Z"/><path d="M6.5 11.2V16c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3v-4.8M21.5 9v5"/></svg></div>
         <div class="sol-title">Education</div>
         <div class="sol-desc">Handle student enquiries, admissions, and course onboarding automatically 24/7.</div>
         <span class="sol-badge">Student Enquiry Automation</span>
       </div>
       <div class="sol-card fade-up">
-        <div class="sol-icon">🛍️</div>
+        <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M5.5 8h13l1 12h-15l1-12Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div>
         <div class="sol-title">E-commerce</div>
         <div class="sol-desc">Automate cart recovery, upsells, order updates, and customer support to boost revenue.</div>
         <span class="sol-badge">Sales Automation</span>
       </div>
       <div class="sol-card fade-up">
-        <div class="sol-icon">💰</div>
+        <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M4.5 21V9m5 12V9m5 12V9m5 12V9M2.5 9 12 3.5 21.5 9M2 9h20"/></svg></div>
         <div class="sol-title">Finance</div>
         <div class="sol-desc">Simplify client onboarding, document collection, and compliance workflows with AI.</div>
         <span class="sol-badge">Client Onboarding Automation</span>
       </div>
       <div class="sol-card fade-up">
-        <div class="sol-icon">🏪</div>
+        <div class="sol-icon"><svg viewBox="0 0 24 24"><path d="M3.5 9 5 4h14l1.5 5"/><path d="M3.5 9a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.4 0"/><path d="M5.5 11.5V20h13v-8.5M9.5 20v-5h5v5"/></svg></div>
         <div class="sol-title">Local Businesses</div>
         <div class="sol-desc">Generate and nurture local leads on autopilot with Google, Meta, and WhatsApp integrations.</div>
         <span class="sol-badge">Lead Generation Systems</span>
@@ -1539,7 +1547,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <p class="section-sub">Every engagement is scoped to your goals and quoted after a free consultation. The plans below show exactly what is included at each level.</p>
     </div>
 
-        <div class="pricing-section-title fade-up">🤖 Voice agent Automation Plans</div>
+        <div class="pricing-section-title fade-up">Voice Agent Automation Plans</div>
     <div class="pricing-grid">
       <div class="price-card fade-up">
         <div class="price-name">Starter</div>
@@ -1567,7 +1575,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
           <li>Automatic daily Email Notification of call sheet report</li>
           <li>Automatic call summary data entry</li>
         </ul>
-        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center" onclick="openPlanModal('Growth AI Automation', 'Contact Sales Team')">Contact Us ⭐</a>
+        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center" onclick="openPlanModal('Growth AI Automation', 'Contact Sales Team')">Contact Us</a>
       </div>
       <div class="price-card fade-up" style="border-color:var(--blue);background:linear-gradient(135deg,var(--blue-light),#fff)">
         <div class="price-name">Enterprise</div>
@@ -1584,7 +1592,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
     </div>
 
-    <div class="pricing-section-title fade-up">🤖 Chat agent Automation Plans</div>
+    <div class="pricing-section-title fade-up">Chat Agent Automation Plans</div>
     <div class="pricing-grid">
       <div class="price-card fade-up">
         <div class="price-name">Starter</div>
@@ -1612,7 +1620,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
           <li>Automatic Email Confirmation</li>
           <li>Automatic calendar scheduling</li>
         </ul>
-        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center" onclick="openPlanModal('Growth AI Automation', 'Contact Sales Team')">Contact Us ⭐</a>
+        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center" onclick="openPlanModal('Growth AI Automation', 'Contact Sales Team')">Contact Us</a>
       </div>
       <div class="price-card fade-up" style="border-color:var(--blue);background:linear-gradient(135deg,var(--blue-light),#fff)">
         <div class="price-name">Enterprise</div>
@@ -1629,7 +1637,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
     </div>
 
-    <div class="pricing-section-title fade-up" style="margin-top:60px">📣 Digital Marketing Plans</div>
+    <div class="pricing-section-title fade-up" style="margin-top:60px">Digital Marketing Plans</div>
     <div class="pricing-grid">
       <div class="price-card fade-up">
         <div class="price-name">Starter Marketing</div>
@@ -1652,7 +1660,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
           <li>Meta Ads (Facebook/Instagram)</li>
           <li>Lead Generation Funnels</li>
         </ul>
-        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center" onclick="openPlanModal('Growth Digital Marketing', 'Contact Sales Team')">Contact Us ⭐</a>
+        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center" onclick="openPlanModal('Growth Digital Marketing', 'Contact Sales Team')">Contact Us</a>
       </div>
       <div class="price-card fade-up">
         <div class="price-name">Scale Marketing</div>
@@ -1679,19 +1687,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     </div>
     <div class="results-grid">
       <div class="result-card fade-up">
-        <div class="result-icon">🤖</div>
+        <div class="result-icon"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></div>
         <div class="result-client">AI Lead Qualification</div>
         <div class="result-stat">&lt;60s</div>
         <div class="result-label">First reply to every enquiry, 24 hours a day. Leads are qualified, tagged and pushed into your CRM with the full conversation attached.</div>
       </div>
       <div class="result-card fade-up">
-        <div class="result-icon">🏥</div>
+        <div class="result-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M8.5 15.5l2 2 4-4"/></svg></div>
         <div class="result-client">Appointment Automation</div>
         <div class="result-stat">24/7</div>
         <div class="result-label">Bookings, reminders and rescheduling handled automatically, so your front desk only deals with exceptions instead of routine admin.</div>
       </div>
       <div class="result-card fade-up">
-        <div class="result-icon">📈</div>
+        <div class="result-icon"><svg viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
         <div class="result-client">Paid Media + Follow-up</div>
         <div class="result-stat">Monthly</div>
         <div class="result-label">Campaign-to-CRM tracking in one loop, with a cost-per-qualified-lead review every month and budget shifted to what is working.</div>
@@ -1719,24 +1727,24 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <span class="section-tag">About Us</span>
         <h2 class="section-title">About <span>VEXTROTECH &amp; MEDIA</span></h2>
         <div class="mission-box">
-          <p>🎯 <strong>Mission:</strong> Empowering businesses through intelligent automation and modern digital solutions that create real, measurable impact.</p>
+          <p><strong>Mission:</strong> Empowering businesses through intelligent automation and modern digital solutions that create real, measurable impact.</p>
         </div>
         <p class="section-sub">VEXTROTECH &amp; MEDIA helps businesses leverage Artificial Intelligence, Automation, and Digital Marketing to increase efficiency, generate more revenue, and create scalable growth systems. We combine deep technical expertise with creative marketing strategies to deliver results that matter.</p>
         <div class="values-grid">
           <div class="value-item">
-            <div class="value-icon">💡</div>
+            <div class="value-icon"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5.9 1.2.9 2V16h5.4v-.2c0-.8.3-1.5.9-2A6 6 0 0 0 12 3Z"/></svg></div>
             <div class="value-text"><div class="vt">Innovation</div><div class="vd">Cutting-edge AI solutions</div></div>
           </div>
           <div class="value-item">
-            <div class="value-icon">🤝</div>
+            <div class="value-icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-4a8 8 0 1 1 15-4Z"/><path d="M8.5 11h7M8.5 14.5h4"/></svg></div>
             <div class="value-text"><div class="vt">Transparency</div><div class="vd">Clear communication always</div></div>
           </div>
           <div class="value-item">
-            <div class="value-icon">🎯</div>
+            <div class="value-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
             <div class="value-text"><div class="vt">Results Driven</div><div class="vd">Measurable ROI focus</div></div>
           </div>
           <div class="value-item">
-            <div class="value-icon">🌟</div>
+            <div class="value-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></svg></div>
             <div class="value-text"><div class="vt">Customer Success</div><div class="vd">Your growth is our goal</div></div>
           </div>
         </div>
@@ -2254,9 +2262,27 @@ document.getElementById('policyOverlay').addEventListener('click', function(e){
 
 
 // NAV SCROLL
+var navTick = false;
 window.addEventListener('scroll', function(){
-  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
-});
+  if(navTick) return;
+  navTick = true;
+  requestAnimationFrame(function(){
+    navTick = false;
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+  });
+}, {passive:true});
+
+// PAUSE ANIMATIONS THAT ARE OFF SCREEN
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  var moving = document.querySelectorAll('.logos-inner,.hero-card-main,.hero-float-card');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      e.target.style.animationPlayState = e.isIntersecting ? 'running' : 'paused';
+    });
+  }, {rootMargin:'150px'});
+  moving.forEach(function(el){ io.observe(el); });
+})();
 
 // FADE UP OBSERVER (fallback ensures content is never stuck invisible)
 if('IntersectionObserver' in window){
@@ -2488,7 +2514,7 @@ window.clearFieldErr = function(id){
 };
 function fieldErr(id, msg){
   var el=document.getElementById(id);
-  if(el){ el.textContent='⚠ '+msg; el.style.display='block'; }
+  if(el){ el.textContent=msg; el.style.display='block'; }
 }
 function setBorder(inputId, ok){
   var el=document.getElementById(inputId);
@@ -2571,8 +2597,10 @@ window.switchTab = function(tab){
 // ── TOGGLE PASSWORD VISIBILITY ────────────────────────────────────────────────
 window.togglePw = function(inputId,icon){
   var inp=document.getElementById(inputId);
-  if(inp.type==='password'){ inp.type='text'; icon.textContent='🙈'; }
-  else { inp.type='password'; icon.textContent='👁️'; }
+  var eye='<svg width="18" height="18" viewBox="0 0 24 24" style="display:block;fill:none;stroke:#94A3B8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+  var eyeOff='<svg width="18" height="18" viewBox="0 0 24 24" style="display:block;fill:none;stroke:#94A3B8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M3 3l18 18M10.6 6.1A9.7 9.7 0 0 1 12 6c6 0 9.5 6 9.5 6a15 15 0 0 1-2.6 3.3M6.3 7.4A15.9 15.9 0 0 0 2.5 12S6 18 12 18a9.7 9.7 0 0 0 4.1-.9M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>';
+  if(inp.type==='password'){ inp.type='text'; icon.innerHTML=eyeOff; }
+  else { inp.type='password'; icon.innerHTML=eye; }
 };
 
 // ── FORGOT PASSWORD ───────────────────────────────────────────────────────────
@@ -2597,7 +2625,7 @@ window.doForgotPassword = async function(e){
     var errEl=document.getElementById('loginError');
     errEl.style.background='#F0FDF4'; errEl.style.borderColor='#BBF7D0';
     errEl.style.color='#16A34A';
-    errEl.textContent='✅ Password reset email sent! Check your inbox.';
+    errEl.textContent='Password reset email sent. Check your inbox.';
     errEl.style.display='block';
 
     // SESSION SECURITY (password change ⇒ logout): if a password reset was just
@@ -2649,7 +2677,7 @@ window.doGoogleSignIn = async function(){
     }
   } catch(err){
     if(err.code!=='auth/popup-closed-by-user'){
-      showToast('Google sign-in failed: '+err.message,'#EF4444','❌');
+      showToast('Google sign-in failed: '+err.message,'#EF4444');
     }
   }
 };
@@ -2658,7 +2686,7 @@ window.saveGooglePhone = async function(){
   var phone = document.getElementById('gpfPhone').value.trim();
   var errEl = document.getElementById('gpfError');
   if(!phone||!isValidPhone(phone)){
-    errEl.textContent='⚠ Enter a valid 10-digit Indian mobile number.';
+    errEl.textContent='Enter a valid 10-digit Indian mobile number.';
     errEl.style.display='block';
     return;
   }
@@ -2671,7 +2699,7 @@ window.saveGooglePhone = async function(){
     closeAuth();
     executePendingAction();
   } catch(err){
-    errEl.textContent='⚠ '+err.message;
+    errEl.textContent=err.message;
     errEl.style.display='block';
   }
 };
@@ -2723,7 +2751,7 @@ window.doSignup = async function(){
   // Protects the Signup endpoint from being hammered / used for enumeration or spam.
   var rl = RateLimiter.attempt('signup', 5, 15*60*1000, 15*60*1000);
   if(!rl.allowed){
-    errEl.textContent = '⚠ Too many signup attempts. Please try again in '+RateLimiter.fmtSeconds(rl.lockedUntil - Date.now())+'.';
+    errEl.textContent = 'Too many signup attempts. Please try again in '+RateLimiter.fmtSeconds(rl.lockedUntil - Date.now())+'.';
     errEl.style.display='block';
     return;
   }
@@ -2741,7 +2769,7 @@ window.doSignup = async function(){
       joinedAt    : serverTimestamp(),
       profileComplete: true
     });
-    okEl.textContent='🎉 Account created! Logging you in...';
+    okEl.textContent='Account created. Logging you in...';
     okEl.style.display='block';
     setTimeout(function(){
       closeAuth();
@@ -2752,7 +2780,7 @@ window.doSignup = async function(){
     var msg = err.code==='auth/email-already-in-use'
       ? 'This email is already registered. Please login.'
       : err.message;
-    errEl.textContent='⚠️ '+msg;
+    errEl.textContent=msg;
     errEl.style.display='block';
   }
 };
@@ -2777,7 +2805,7 @@ window.doLogin = async function(){
   var LOGIN_MAX = 5, LOGIN_WINDOW_MS = 15*60*1000, LOGIN_LOCK_MS = 15*60*1000;
   var lockState = RateLimiter.checkLocked('login:'+email);
   if(!lockState.allowed){
-    errEl.textContent = '🔒 Too many failed login attempts. Account locked for '+RateLimiter.fmtSeconds(lockState.lockedUntil - Date.now())+'. Try again later or reset your password.';
+    errEl.textContent = 'Too many failed login attempts. Account locked for '+RateLimiter.fmtSeconds(lockState.lockedUntil - Date.now())+'. Try again later or reset your password.';
     errEl.style.display='block';
     return;
   }
@@ -2797,9 +2825,9 @@ window.doLogin = async function(){
     var fail = RateLimiter.registerFailure('login:'+email, LOGIN_MAX, LOGIN_WINDOW_MS, LOGIN_LOCK_MS);
     if(fail.locked){
       msg = 'Too many failed login attempts. Account locked for '+RateLimiter.fmtSeconds(fail.lockedUntil - Date.now())+' for your security.';
-      errEl.textContent='🔒 '+msg;
+      errEl.textContent=msg;
     } else {
-      errEl.textContent='⚠️ '+msg+' ('+fail.remaining+' attempt'+(fail.remaining===1?'':'s')+' remaining before temporary lockout.)';
+      errEl.textContent=msg+' ('+fail.remaining+' attempt'+(fail.remaining===1?'':'s')+' remaining before temporary lockout.)';
     }
     errEl.style.display='block';
   }
@@ -2833,7 +2861,7 @@ function updateNavForUser(user){
   document.getElementById('navSignupBtn').style.display ='none';
   document.getElementById('navUserArea').style.display  ='flex';
   document.getElementById('navAvatar').textContent      =initials;
-  document.getElementById('navWelcome').innerHTML       ='Welcome, <strong>'+first+'</strong> 👋';
+  document.getElementById('navWelcome').innerHTML       ='Welcome, <strong>'+first+'</strong>';
   document.getElementById('dropName').textContent       =dn;
   document.getElementById('dropEmail').textContent      =user.email||'';
 }
@@ -2903,14 +2931,14 @@ function executePendingAction(){
 function executePendingRedirect(){ executePendingAction(); }
 
 // ── TOASTS ────────────────────────────────────────────────────────────────────
-function showAuthPromptToast(msg){ showToast(msg,'#F59E0B','⚠️'); }
-function showSuccessToast(msg){    showToast(msg,'#10B981','✅'); }
+function showAuthPromptToast(msg){ showToast(msg,'#F59E0B'); }
+function showSuccessToast(msg){    showToast(msg,'#10B981'); }
 window.showAuthPromptToast=showAuthPromptToast;
 window.showSuccessToast=showSuccessToast;
 function showToast(msg,color,icon){
   var t=document.createElement('div');
   t.style.cssText='position:fixed;bottom:24px;right:24px;z-index:99999;background:'+color+';color:#fff;padding:14px 20px;border-radius:14px;font-family:Poppins,sans-serif;font-weight:600;font-size:.9rem;box-shadow:0 8px 32px rgba(0,0,0,.2);display:flex;align-items:center;gap:10px;max-width:340px;animation:authPop .3s ease;';
-  t.innerHTML=icon+'<span>'+msg+'</span>';
+  t.innerHTML='<span>'+msg+'</span>';
   document.body.appendChild(t);
   setTimeout(function(){ t.style.opacity='0'; t.style.transition='opacity .4s'; setTimeout(function(){ t.remove(); },400); },3500);
 }
@@ -2919,7 +2947,7 @@ function showToast(msg,color,icon){
 function showWelcomeBanner(firstName){
   var b=document.createElement('div');
   b.style.cssText='position:fixed;top:80px;left:50%;transform:translateX(-50%);z-index:99998;background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff;padding:14px 28px;border-radius:50px;font-family:Poppins,sans-serif;font-weight:700;font-size:.95rem;box-shadow:0 8px 32px rgba(59,130,246,.4);white-space:nowrap;animation:authPop .4s ease;';
-  b.textContent='🎉 Welcome, '+firstName+'! Great to have you here.';
+  b.textContent='Welcome, '+firstName+'. Great to have you here.';
   document.body.appendChild(b);
   setTimeout(function(){ b.style.opacity='0'; b.style.transition='opacity .5s'; setTimeout(function(){ b.remove(); },500); },3000);
 }
@@ -2933,7 +2961,7 @@ window.openPlanModal=function(planName,planPrice){
   document.getElementById('planFormSection').style.display='block';
   document.getElementById('planSuccessSection').style.display='none';
   var btn=document.getElementById('planSubmitBtn');
-  btn.disabled=false; btn.textContent='🚀 Send My Request';
+  btn.disabled=false; btn.textContent='Send My Request';
   // Pre-fill from user
   if(_currentUser){
     document.getElementById('pf_name').value=_currentUser.displayName||'';
@@ -2981,7 +3009,7 @@ window.submitPlanContact=async function(){
   if(!email||!isValidEmail(email))      errors.push('Enter a valid email address.');
   if(!industry)                         errors.push('Select your industry.');
   if(!desc||desc.length<20)             errors.push('Describe your business (at least 20 characters).');
-  if(errors.length){ errEl.textContent='⚠️ '+errors[0]; errEl.style.display='block'; return; }
+  if(errors.length){ errEl.textContent=errors[0]; errEl.style.display='block'; return; }
 
   // Visitors without an account: hand the enquiry to their email app instead of
   // dead-ending on a login prompt (plan_enquiries requires a signed-in user).
@@ -2998,7 +3026,7 @@ window.submitPlanContact=async function(){
       desc
     ]);
     closePlanModal();
-    showSuccessToast('✅ Opening your email app with your enquiry. You can also email hello@vextrotech.com.');
+    showSuccessToast('Opening your email app with your enquiry. You can also email hello@vextrotech.com.');
     return;
   }
 
@@ -3006,7 +3034,7 @@ window.submitPlanContact=async function(){
   var planRlKey = 'planenq:'+_currentUser.uid;
   var planCd = RateLimiter.checkCooldown(planRlKey, 60*1000);
   if(!planCd.allowed){
-    errEl.textContent='⚠️ Please wait '+RateLimiter.fmtSeconds(planCd.waitMs)+' before submitting another enquiry.';
+    errEl.textContent='Please wait '+RateLimiter.fmtSeconds(planCd.waitMs)+' before submitting another enquiry.';
     errEl.style.display='block';
     return;
   }
@@ -3032,8 +3060,8 @@ window.submitPlanContact=async function(){
     document.getElementById('planFormSection').style.display='none';
     document.getElementById('planSuccessSection').style.display='block';
   } catch(err){
-    btn.disabled=false; btn.textContent='🚀 Send My Request';
-    errEl.textContent='⚠️ Something went wrong: '+err.message;
+    btn.disabled=false; btn.textContent='Send My Request';
+    errEl.textContent='Something went wrong: '+err.message;
     errEl.style.display='block';
   }
 };
@@ -3072,7 +3100,7 @@ window.authSubmitForm=async function(){
   else if(message.length<20){ fieldErr('cf_messageErr','Please describe your requirement in at least 20 characters.'); setBorder('cf_message',false); ok=false; }
 
   if(!ok){
-    formErrEl.textContent='⚠️ Please fix the highlighted fields above.';
+    formErrEl.textContent='Please fix the highlighted fields above.';
     formErrEl.style.display='block';
     return;
   }
@@ -3091,7 +3119,7 @@ window.authSubmitForm=async function(){
       message
     ]);
     ['cf_name','cf_company','cf_email','cf_phone','cf_service','cf_message'].forEach(function(id){ var el=document.getElementById(id); if(el) el.value=''; });
-    showSuccessToast('✅ Opening your email app with your message. You can also write to hello@vextrotech.com.');
+    showSuccessToast('Opening your email app with your message. You can also write to hello@vextrotech.com.');
     return;
   }
 
@@ -3099,7 +3127,7 @@ window.authSubmitForm=async function(){
   // (protects the Contact Form + its underlying write API from spam/abuse)
   var cfCd = RateLimiter.checkCooldown('contactform:'+_currentUser.uid, 60*1000);
   if(!cfCd.allowed){
-    formErrEl.textContent='⚠️ Please wait '+RateLimiter.fmtSeconds(cfCd.waitMs)+' before sending another message.';
+    formErrEl.textContent='Please wait '+RateLimiter.fmtSeconds(cfCd.waitMs)+' before sending another message.';
     formErrEl.style.display='block';
     return;
   }
@@ -3133,9 +3161,9 @@ window.authSubmitForm=async function(){
     RateLimiter.markCooldown('contactform:'+_currentUser.uid);
     var dn=_currentUser.displayName||_currentUser.email||'there';
     var first=dn.split(' ')[0];
-    showSuccessToast('✅ Thank you, '+first+'! Your message has been received. We will contact you within 24 hours.');
+    showSuccessToast('Thank you, '+first+'! Your message has been received. We will contact you within 24 hours.');
   } catch(err){
-    formErrEl.textContent='⚠️ Something went wrong: '+err.message;
+    formErrEl.textContent='Something went wrong: '+err.message;
     formErrEl.style.display='block';
   } finally {
     btn.disabled=false; btn.textContent=originalText;
@@ -3223,17 +3251,17 @@ window.addEventListener('DOMContentLoaded',function(){
 
       <!-- Submit -->
       <button type="button" onclick="submitPlanContact()" id="planSubmitBtn" style="width:100%;padding:14px;background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff;border:none;border-radius:12px;font-family:'Poppins',sans-serif;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 4px 16px rgba(59,130,246,.35);transition:all .25s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(59,130,246,.5)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(59,130,246,.35)'">
-        🚀 Send My Request
+        <svg width="16" height="16" viewBox="0 0 24 24" style="margin-right:8px;vertical-align:-3px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round"><path d="m21.5 2.5-9.5 19-2.5-8-8-2.5 20-8.5Z"/><path d="M21.5 2.5 9.5 13.5"/></svg>Send My Request
       </button>
-      <p style="text-align:center;font-size:.75rem;color:#94A3B8;margin-top:12px;font-family:'Inter',sans-serif;">🔒 Your data is safe. No spam, ever.</p>
+      <p style="text-align:center;font-size:.75rem;color:#94A3B8;margin-top:12px;font-family:'Inter',sans-serif;">Your data is safe. No spam, ever.</p>
     </div>
 
     <!-- Success State -->
     <div id="planSuccessSection" style="display:none;padding:48px 32px;text-align:center;">
-      <div style="font-size:3rem;margin-bottom:16px;">🎉</div>
+      <div style="width:64px;height:64px;margin:0 auto 16px;border-radius:50%;background:#ECFDF5;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" style="fill:none;stroke:#0E9F6E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="m4.5 12.5 5 5 10-11"/></svg></div>
       <h3 style="font-family:'Poppins',sans-serif;font-size:1.4rem;font-weight:800;color:#0F172A;margin-bottom:10px;">Thank You!</h3>
       <p style="font-size:.9rem;color:#64748B;line-height:1.7;margin-bottom:8px;">Your request has been received. Our team will <strong>contact you within 24 hours</strong> to discuss your requirements.</p>
-      <p style="font-size:.85rem;color:#3B82F6;font-weight:600;font-family:'Poppins',sans-serif;">📱 Check your WhatsApp &amp; Email!</p>
+      <p style="font-size:.85rem;color:#3B82F6;font-weight:600;font-family:'Poppins',sans-serif;">Check your WhatsApp and email.</p>
       <button type="button" onclick="closePlanModal()" style="margin-top:24px;padding:12px 32px;background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff;border:none;border-radius:10px;font-family:'Poppins',sans-serif;font-weight:600;font-size:.9rem;cursor:pointer;">Close</button>
     </div>
   </div>
@@ -3245,12 +3273,12 @@ window.addEventListener('DOMContentLoaded',function(){
 ═══════════════════════════════════════ -->
 
 <!-- Tooltip -->
-<div id="vtChat-tooltip">👋 Hi! Ask me anything</div>
+<div id="vtChat-tooltip">Hi! Ask me anything</div>
 
 <!-- Chat Window (fixed, above stack) -->
 <div id="vtChat-window">
   <div id="vtChat-header">
-    <div id="vtChat-avatar">🤖</div>
+    <div id="vtChat-avatar"><svg width="20" height="20" viewBox="0 0 24 24" style="fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="4.5" y="8" width="15" height="12" rx="3"/><path d="M12 4.5V8M9 13.5h.01M15 13.5h.01M9.5 17h5"/><circle cx="12" cy="3.5" r="1"/></svg></div>
     <div id="vtChat-header-info">
       <div id="vtChat-header-name">Vex — Vextrotech Assistant</div>
       <div id="vtChat-status"><span class="vt-online-dot"></span> Online · Replies instantly</div>
@@ -3258,11 +3286,11 @@ window.addEventListener('DOMContentLoaded',function(){
     <button type="button" id="vtChat-close-btn" onclick="vtToggle()">✕</button>
   </div>
   <div id="vtChat-topics">
-    <button type="button" class="vt-topic" onclick="vtAsk('What services do you offer?')">🚀 Services</button>
-    <button type="button" class="vt-topic" onclick="vtAsk('What are your pricing plans?')">💰 Pricing</button>
-    <button type="button" class="vt-topic" onclick="vtAsk('How do I get started?')">🎯 Get Started</button>
-    <button type="button" class="vt-topic" onclick="vtAsk('What is AI Automation?')">🤖 AI Automation</button>
-    <button type="button" class="vt-topic" onclick="vtAsk('How to contact you?')">📞 Contact</button>
+    <button type="button" class="vt-topic" onclick="vtAsk('What services do you offer?')">Services</button>
+    <button type="button" class="vt-topic" onclick="vtAsk('What are your pricing plans?')">Pricing</button>
+    <button type="button" class="vt-topic" onclick="vtAsk('How do I get started?')">Get Started</button>
+    <button type="button" class="vt-topic" onclick="vtAsk('What is AI Automation?')">AI Automation</button>
+    <button type="button" class="vt-topic" onclick="vtAsk('How to contact you?')">Contact</button>
   </div>
   <div id="vtChat-messages"></div>
   <div id="vtChat-inputbar">
@@ -3297,19 +3325,19 @@ slot.innerHTML = '<button type="button" id="vtChat-launcher" onclick="vtToggle()
 // ── FAQ KNOWLEDGE BASE ────────────────────────────────────────────────────────
 var FAQ = [
   { keys:['hello','hi','hey','hii','helo','howdy','namaste','good morning','good afternoon','good evening','greetings','sup','yo'],
-    ans:"👋 Hi there! I'm <strong>Vex</strong>, Vextrotech's assistant.<br>How can I help you today?",
+    ans:"Hi there. I'm <strong>Vex</strong>, Vextrotech's assistant.<br>How can I help you today?",
     chips:['What services do you offer?','What are your pricing plans?','How do I get started?','How to contact you?'] },
 
   { keys:['service','offer','provide','help','what do you do','what you do','capabilities'],
-    ans:"We offer <strong>2 core services</strong>:<br><br>🤖 <strong>AI Automation</strong> — Automate workflows, WhatsApp bots, CRM, lead gen & more.<br><br>📣 <strong>Digital Marketing</strong> — SEO, social media, paid ads & full growth strategy.",
+    ans:"We offer <strong>2 core services</strong>:<br><br><strong>AI Automation</strong> — Automate workflows, WhatsApp bots, CRM, lead gen & more.<br><br><strong>Digital Marketing</strong> — SEO, social media, paid ads & full growth strategy.",
     chips:['Tell me about AI Automation','Tell me about Digital Marketing','What are your pricing plans?'] },
 
   { keys:['ai automation','automate','automation','workflow','bot','whatsapp','crm','chatbot','ai','artificial intelligence','machine learning'],
-    ans:"🤖 <strong>AI Automation</strong> is our flagship!<br><br>✅ WhatsApp & web chatbots<br>✅ Lead capture & CRM automation<br>✅ Invoice & billing workflows<br>✅ Auto follow-ups & reminders<br>✅ Custom AI integrations<br><br>Plans start at <strong>₹35,000/mo</strong>.",
+    ans:"<strong>AI Automation</strong> is our flagship.<br><br>• WhatsApp & web chatbots<br>• Lead capture & CRM automation<br>• Invoice & billing workflows<br>• Auto follow-ups & reminders<br>• Custom AI integrations<br><br>Plans start at <strong>₹35,000/mo</strong>.",
     chips:['What are your pricing plans?','How do I get started?','Talk to the team'] },
 
   { keys:['digital marketing','seo','social media','ads','marketing','content','growth','campaign','meta','google ads','facebook'],
-    ans:"📣 <strong>Digital Marketing</strong> services:<br><br>✅ SEO (Search Engine Optimization)<br>✅ Social Media Management<br>✅ Google & Meta Paid Ads<br>✅ Content Marketing<br>✅ Email Marketing<br>✅ Brand Strategy<br><br>Plans start at <strong>₹25,000/mo</strong>.",
+    ans:"<strong>Digital Marketing</strong> services:<br><br>• SEO (Search Engine Optimization)<br>• Social Media Management<br>• Google & Meta Paid Ads<br>• Content Marketing<br>• Email Marketing<br>• Brand Strategy<br><br>Plans start at <strong>₹25,000/mo</strong>.",
     chips:['What are your pricing plans?','How do I get started?','Talk to the team'] },
 
   { keys:['price','pricing','cost','plan','package','charge','fee','rate','how much','affordable','₹','rs','rupee','budget','expensive','cheap'],
@@ -3317,42 +3345,42 @@ var FAQ = [
     chips:['How do I get started?','How to contact you?'] },
 
   { keys:['start','begin','get started','signup','sign up','register','onboard','new client','how to','first step','join','purchase','buy'],
-    ans:"🎯 <strong>Getting started is easy:</strong><br><br>1️⃣ <strong>Sign Up</strong> on our website<br>2️⃣ <strong>Choose a plan</strong> that fits<br>3️⃣ <strong>Click Contact Us</strong> on the plan<br>4️⃣ Fill the form — we call you within <strong>24 hours!</strong>",
+    ans:"<strong>Getting started is easy:</strong><br><br>1. <strong>Sign Up</strong> on our website<br>2. <strong>Choose a plan</strong> that fits<br>3. <strong>Click Contact Us</strong> on the plan<br>4. Fill the form — we call you within <strong>24 hours!</strong>",
     chips:['What are your pricing plans?','How to contact you?'] },
 
   { keys:['contact','reach','call','email','phone','talk','human','team','support','speak','connect','meet','enquiry','inquiry','whatsapp number'],
-    ans:"📞 <strong>Contact Vextrotech:</strong><br><br>📱 WhatsApp: <strong>+91 70453 01746</strong><br>📧 Email: <strong>hello@vextrotech.com</strong><br><br>Or scroll to our <strong>Contact Section</strong> and fill the form — we reply within <strong>24 hours!</strong>",
+    ans:"<strong>Contact Vextrotech:</strong><br><br>WhatsApp: <strong>+91 70453 01746</strong><br>Email: <strong>hello@vextrotech.com</strong><br><br>Or scroll to our <strong>Contact Section</strong> and fill the form — we reply within <strong>24 hours!</strong>",
     chips:['How do I get started?','What are your pricing plans?'] },
 
   { keys:['result','outcome','roi','return','growth','increase','lead','client','case study','proof','success','achieve','number','stat'],
-    ans:"📈 <strong>Our Results:</strong><br><br>✅ 150+ Clients Served<br>✅ 320% Average Lead Increase<br>✅ 98% Client Satisfaction<br>✅ 5+ Years Experience<br><br>We've helped <strong>Real Estate, Healthcare, Education & E-Commerce</strong> businesses scale faster!",
+    ans:"<strong>Our Results:</strong><br><br>• 150+ Clients Served<br>• 320% Average Lead Increase<br>• 98% Client Satisfaction<br>• 5+ Years Experience<br><br>We've helped <strong>Real Estate, Healthcare, Education & E-Commerce</strong> businesses scale faster!",
     chips:['What services do you offer?','What are your pricing plans?'] },
 
   { keys:['industry','sector','niche','real estate','healthcare','education','ecommerce','retail','restaurant','hotel','finance','who do you work with','business type'],
-    ans:"🏢 <strong>Industries we serve:</strong><br><br>🏠 Real Estate<br>🏥 Healthcare & Clinics<br>🎓 Education & EdTech<br>🛒 E-Commerce & Retail<br>🏨 Hospitality & Food<br>💰 Finance & BFSI<br>🏭 Manufacturing<br><br>If your business needs growth — we can help!",
+    ans:"<strong>Industries we serve:</strong><br><br>• Real Estate<br>• Healthcare & Clinics<br>• Education & EdTech<br>• E-Commerce & Retail<br>• Hospitality & Food<br>• Finance & BFSI<br>• Manufacturing<br><br>If your business needs growth — we can help!",
     chips:['What services do you offer?','What are your pricing plans?'] },
 
   { keys:['time','how long','duration','timeline','deliver','turnaround','fast','quick','days','week','month','when ready'],
-    ans:"⏱️ <strong>Our Timelines:</strong><br><br>🤖 AI Automation setup: <strong>7–14 days</strong><br>📣 Marketing campaign: <strong>3–7 days</strong><br>📞 First consultation: <strong>Within 24 hours</strong><br><br>We move fast so your business doesn't wait!",
+    ans:"<strong>Our Timelines:</strong><br><br>AI Automation setup: <strong>7–14 days</strong><br>Marketing campaign: <strong>3–7 days</strong><br>First consultation: <strong>Within 24 hours</strong><br><br>We move fast so your business doesn't wait!",
     chips:['How do I get started?','How to contact you?'] },
 
   { keys:['refund','cancel','guarantee','money back','safe','risk','free trial','satisfaction','commitment','contract','lock'],
-    ans:"🛡️ <strong>Our Commitment:</strong><br><br>✅ Free first consultation<br>✅ No hidden charges<br>✅ Transparent monthly reporting<br>✅ Dedicated account manager<br>✅ Cancel anytime (monthly plans)<br><br>We work until you're satisfied!",
+    ans:"<strong>Our Commitment:</strong><br><br>• Free first consultation<br>• No hidden charges<br>• Transparent monthly reporting<br>• Dedicated account manager<br>• Cancel anytime (monthly plans)<br><br>We work until you're satisfied!",
     chips:['What are your pricing plans?','How to contact you?'] },
 
   { keys:['thank','thanks','thankyou','thank you','great','awesome','perfect','nice','helpful','cool','good','wonderful'],
-    ans:"😊 You're most welcome! Happy to help.<br><br>Anything else I can help you with?",
+    ans:"You're most welcome! Happy to help.<br><br>Anything else I can help you with?",
     chips:['What services do you offer?','What are your pricing plans?','How to contact you?'] },
 
   { keys:['bye','goodbye','see you','later','ok bye','nothing else','done','that is all','no thanks'],
-    ans:"👋 Goodbye! Thanks for chatting with us.<br><br>Feel free to return anytime. We'd love to help your business grow! 🚀",
+    ans:"Goodbye! Thanks for chatting with us.<br><br>Feel free to return anytime. We'd love to help your business grow.",
     chips:['Talk to the team'] },
 ];
 
 var FALLBACKS = [
-  "🤔 I'm not sure about that one. Try one of these:",
-  "💬 Great question! Let me connect you with our team for a detailed answer. Meanwhile:",
-  "🙋 I didn't quite get that — here are some popular questions:",
+  "I'm not sure about that one. Try one of these:",
+  "Great question. Let me connect you with our team for a detailed answer. Meanwhile:",
+  "I didn't quite get that. Here are some popular questions:",
 ];
 
 // ── ENGINE ────────────────────────────────────────────────────────────────────
@@ -3384,7 +3412,9 @@ function addMsg(html, role, chips){
 
   var ico  = document.createElement('div');
   ico.className = 'vt-ico';
-  ico.textContent = role==='bot' ? '🤖' : '👤';
+  ico.innerHTML = role==='bot'
+    ? '<svg width="15" height="15" viewBox="0 0 24 24" style="fill:none;stroke:#2563EB;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="4.5" y="8" width="15" height="12" rx="3"/><path d="M12 4.5V8M9 13.5h.01M15 13.5h.01M9.5 17h5"/></svg>'
+    : '<svg width="15" height="15" viewBox="0 0 24 24" style="fill:none;stroke:#2563EB;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21c0-4.1 3.4-7.5 7.5-7.5s7.5 3.4 7.5 7.5"/></svg>';
 
   var bub  = document.createElement('div');
   bub.className = 'vt-bubble';
@@ -3404,8 +3434,8 @@ function addMsg(html, role, chips){
       btn.className='vt-chip';
       btn.textContent=c;
       btn.onclick=function(){
-        if(c==='🔑 Login to View Pricing'){ openAuth('login'); return; }
-        if(c==='✨ Sign Up Free'){ openAuth('signup'); return; }
+        if(c==='Login to view pricing'){ openAuth('login'); return; }
+        if(c==='Sign up free'){ openAuth('signup'); return; }
         vtAsk(c);
       };
       cr.appendChild(btn);
@@ -3425,7 +3455,7 @@ function showTyping(){
     t = document.createElement('div');
     t.id='_vt_typing';
     t.className='vt-msg vt-bot vt-typing';
-    t.innerHTML='<div class="vt-ico">🤖</div><div class="vt-bubble"><span class="vt-dot"></span><span class="vt-dot"></span><span class="vt-dot"></span></div>';
+    t.innerHTML='<div class="vt-ico"><svg width="15" height="15" viewBox="0 0 24 24" style="fill:none;stroke:#2563EB;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="4.5" y="8" width="15" height="12" rx="3"/><path d="M12 4.5V8M9 13.5h.01M15 13.5h.01M9.5 17h5"/></svg></div><div class="vt-bubble"><span class="vt-dot"></span><span class="vt-dot"></span><span class="vt-dot"></span></div>';
     box.appendChild(t);
   }
   t.style.display='flex';
@@ -3443,7 +3473,7 @@ function respond(q){
     var match=vtMatch(q);
     if(match){
       if(match.ans==='__PRICING_GATED__'){
-        addMsg('💰 <strong>Our Plans:</strong><br><br>🤖 <strong>AI Automation</strong><br>• Starter — small teams getting started<br>• Growth — scaling teams (most popular)<br>• Enterprise — custom build<br><br>📣 <strong>Digital Marketing</strong><br>• Starter — brand building<br>• Growth — lead generation<br>• Scale — full-funnel marketing<br><br>Full plan details are on our <a href="#pricing" style="color:#3B82F6;font-weight:600">Pricing section</a>. Every engagement is scoped and quoted after a <strong>free consultation</strong>.','bot',['How do I get started?','How to contact you?']);
+        addMsg('<strong>Our Plans</strong><br><br><strong>AI Automation</strong><br>• Starter — small teams getting started<br>• Growth — scaling teams (most popular)<br>• Enterprise — custom build<br><br><strong>Digital Marketing</strong><br>• Starter — brand building<br>• Growth — lead generation<br>• Scale — full-funnel marketing<br><br>Full plan details are on our <a href="#pricing" style="color:#3B82F6;font-weight:600">Pricing section</a>. Every engagement is scoped and quoted after a <strong>free consultation</strong>.','bot',['How do I get started?','How to contact you?']);
       } else {
         addMsg(match.ans,'bot',match.chips);
       }
@@ -3484,7 +3514,7 @@ window.vtToggle = function(){
   if(vtOpen && !vtGreeted){
     vtGreeted=true;
     setTimeout(function(){
-      addMsg("👋 Hi! I'm <strong>Vex</strong>, Vextrotech's assistant.<br>What can I help you with today?",'bot',
+      addMsg("Hi! I'm <strong>Vex</strong>, Vextrotech's assistant.<br>What can I help you with today?",'bot',
         ['What services do you offer?','What are your pricing plans?','How do I get started?','How to contact you?']);
     },350);
   }
