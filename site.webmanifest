@@ -1,13 +1,13 @@
 {
   "name": "Vextrotech and Media — AI Automation & Digital Marketing",
   "short_name": "Vextrotech",
-  "description": "AI automation and digital marketing agency in Mumbai: AI chatbots, voice agents, CRM and WhatsApp automation, SEO, paid ads and websites.",
+  "description": "AI automation and digital marketing agency in Mumbai, serving clients in India and worldwide: AI chatbots, voice agents, CRM and WhatsApp automation, SEO, paid ads and websites.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#0F172A",
-  "lang": "en-IN",
+  "lang": "en",
   "icons": [
     {
       "src": "icon-192.png",
