@@ -18,3 +18,16 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Send the old Netlify subdomain to the main domain, so there is one copy of the site.
+[[redirects]]
+  from = "https://inspiring-hamster-771fb6.netlify.app/*"
+  to = "https://vextrotechmedia.world/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://inspiring-hamster-771fb6.netlify.app/*"
+  to = "https://vextrotechmedia.world/:splat"
+  status = 301
+  force = true

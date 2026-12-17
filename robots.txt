@@ -1,6 +1,6 @@
-# Vextrotech and Media — https://inspiring-hamster-771fb6.netlify.app
+# Vextrotech and Media — https://vextrotechmedia.world
 User-agent: *
 Allow: /
 
 # No crawl-delay: the site is a single static page.
-Sitemap: https://inspiring-hamster-771fb6.netlify.app/sitemap.xml
+Sitemap: https://vextrotechmedia.world/sitemap.xml
